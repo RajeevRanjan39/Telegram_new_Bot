@@ -104,12 +104,3 @@ If you do not want to keep `python main.py` running continuously:
    - Arguments: `main.py --send-now`
    - Start in: `c:\Users\rajee\OneDrive\Desktop\In\2`
 
-## Submission Checklist (Assignment 2)
-- [ ] Verify `.env` and `data/` are **not** included in your ZIP or GitHub repo.
-- [ ] Export `REPORT.md` (e.g., to PDF via VS Code / browser print) if your instructor requires PDF/DOCX.
-- [ ] Capture screenshots (or a 2–3 min demo video):
-  1. BotFather bot creation confirmation (blur/redact the token!).
-  2. Terminal running `python main.py --dry-run` or `python -m unittest test_bot.py -v`.
-  3. Telegram chat showing `/start`, `/news` with 5+ headlines and clickable links.
-  4. Duplicate prevention proof (running `/news` again or showing skipped count).
-  5. `/topic` inline keyboard selection and `/status` showing the daily schedule.
