@@ -1,0 +1,26 @@
+# Environment secrets (NEVER commit real tokens or API keys!)
+.env
+.env.local
+
+# SQLite database and runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
