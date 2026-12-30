@@ -51,10 +51,10 @@ Copy-Item .env.example .env
 ```
 Open `.env` and paste your token:
 ```env
-TELEGRAM_BOT_TOKEN=1234567890:ABCdefGHIjklMNOpqrSTUvwxYZ
+TELEGRAM_BOT_TOKEN=
 NEWS_COUNT=5
 DEFAULT_TOPIC=ai
-DAILY_SEND_TIME=09:00
+DAILY_SEND_TIME=21:00
 TIMEZONE=Asia/Kolkata
 # Optional bonus: add a Gemini API key for AI summaries
 GEMINI_API_KEY=
