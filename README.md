@@ -51,7 +51,7 @@ Copy-Item .env.example .env
 ```
 Open `.env` and paste your token:
 ```env
-TELEGRAM_BOT_TOKEN=1234567890:ABCdefGHIjklMNOpqrSTUvwxYZ
+TELEGRAM_BOT_TOKEN=???
 NEWS_COUNT=5
 DEFAULT_TOPIC=ai
 DAILY_SEND_TIME=09:00
